@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="200" height="260" viewBox="0 0 200 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Logo mark -->
+  <g transform="translate(50, 20)">
+    <!-- Stylized B with elegant curves -->
+    <path
+      d="M 15 0 L 15 110 M 15 0 C 15 0 70 0 70 27.5 C 70 55 15 55 15 55 M 15 55 C 15 55 75 55 75 82.5 C 75 110 15 110 15 110"
+      stroke="#D4AF37"
+      stroke-width="6"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      fill="none"
+    />
+
+    <!-- Elegant leaf/petal accent - representing beauty & nature -->
+    <path
+      d="M 82 20 Q 95 25 95 35 Q 95 45 82 50 Q 88 40 88 30 Q 88 25 82 20 Z"
+      fill="#F4C4C4"
+      opacity="0.8"
+    />
+    <path
+      d="M 82 65 Q 95 70 95 80 Q 95 90 82 95 Q 88 85 88 75 Q 88 70 82 65 Z"
+      fill="#E8D5C4"
+      opacity="0.6"
+    />
+
+    <!-- Subtle sparkles for luxury -->
+    <circle cx="90" cy="15" r="2" fill="#D4AF37" opacity="0.9" />
+    <circle cx="85" cy="95" r="1.5" fill="#D4AF37" opacity="0.7" />
+    <circle cx="25" cy="25" r="1.5" fill="#F4C4C4" opacity="0.6" />
+
+    <!-- Smooth curve element - representing wellness -->
+    <path
+      d="M 5 40 Q 0 55 5 70"
+      stroke="#E8D5C4"
+      stroke-width="2"
+      stroke-linecap="round"
+      fill="none"
+      opacity="0.5"
+    />
+  </g>
+
+  <!-- Brand name -->
+  <text
+    x="100"
+    y="170"
+    font-family="'Cormorant Garamond', 'Playfair Display', serif"
+    font-size="36"
+    font-weight="300"
+    letter-spacing="3"
+    text-anchor="middle"
+    fill="#5A4A42"
+  >
+    Bellatime
+  </text>
+
+  <!-- Tagline -->
+  <text
+    x="100"
+    y="195"
+    font-family="'Montserrat', 'Inter', sans-serif"
+    font-size="11"
+    font-weight="300"
+    letter-spacing="4"
+    text-anchor="middle"
+    fill="#5A4A42"
+    opacity="0.7"
+  >
+    BEAUTÉ &amp; BIEN-ÊTRE
+  </text>
+</svg>

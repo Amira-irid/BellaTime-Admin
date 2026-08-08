@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="400" height="80" viewBox="0 0 400 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Logo mark -->
+  <g transform="translate(0, 10)">
+    <!-- Stylized B -->
+    <path
+      d="M 10 5 L 10 55 M 10 5 C 10 5 35 5 35 17.5 C 35 30 10 30 10 30 M 10 30 C 10 30 37 30 37 42.5 C 37 55 10 55 10 55"
+      stroke="#D4AF37"
+      stroke-width="4"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      fill="none"
+    />
+
+    <!-- Petal accent -->
+    <path
+      d="M 42 12 Q 50 15 50 22 Q 50 29 42 32 Q 46 24 46 18 Q 46 14 42 12 Z"
+      fill="#F4C4C4"
+      opacity="0.8"
+    />
+
+    <!-- Sparkle -->
+    <circle cx="48" cy="10" r="1.5" fill="#D4AF37" opacity="0.9" />
+  </g>
+
+  <!-- Text -->
+  <text
+    x="75"
+    y="48"
+    font-family="'Cormorant Garamond', 'Playfair Display', serif"
+    font-size="32"
+    font-weight="300"
+    letter-spacing="2"
+    fill="#5A4A42"
+  >
+    Bellatime
+  </text>
+</svg>
