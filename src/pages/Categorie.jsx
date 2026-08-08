@@ -47,7 +47,7 @@ function Categorie(){
                   key={categorie.id}
                     categorie={categorie}
                   nom={categorie.nom}
-                  image={`http://localhost:3000/upload/${categorie.image_url}`}
+                  image={`${import.meta.env.VITE_API_URL}/upload/${categorie.image_url}`}
                    refreshCategories={getcategorie}
                   
                   />
